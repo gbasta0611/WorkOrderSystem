@@ -1,0 +1,6 @@
+stationID	stationName	department	status
+1	CNC Milling Machine	Machining	Operational
+2	Laser Cutting Station	Metal Fabrication	Operational
+3	Welding Station	Metal Fabrication	Under Maintenance
+4	Assembly Bench A	Assembly	Operational
+5	Precision Finishing Lathe	Machining	Operational
