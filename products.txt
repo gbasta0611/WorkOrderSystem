@@ -6,4 +6,4 @@ productID	productName	productCategory	productTime	cost
 5	Stainless Pipe Clamp	Metal Components	8	5.75
 6	Hydraulic Valve Block	Fluid Systems	55	112.00
 7	Safety Guard Panel	Machine Safety	18	21.50
-8	Precision Drive Shaft	Machined Components	35	64.00								
+8	Precision Drive Shaft	Machined Components	35	64.00

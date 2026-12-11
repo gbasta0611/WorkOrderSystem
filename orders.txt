@@ -11,3 +11,4 @@ orderID	productID	orderQuantity	completedQuantity	priority	orderStatus	stationID
 1010	2	90	35	High	On Hold	2	2026-12-09
 1011	5	800	0	Low	Pending	0	2026-12-18
 1012	3	30	30	Medium	Completed	1	2026-11-30
+1013	2	12	0	Medium	Pending	0	2026-12-22

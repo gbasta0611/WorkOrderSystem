@@ -7,7 +7,26 @@
 #include <string>
 #include <iostream>
 #include <set>
+#include <cstdlib>
 
+//template for getting user inpur
+template <typename T>
+	T getInput(const std::string& prompt) {
+    	T value;
+    	std::cout << prompt;
+    	while (!(std::cin >> value)) {
+        	if (std::cin.eof()) {
+            		std::exit(0);
+        	}
+        	std::cin.clear();
+        	std::cin.ignore(1000, '\n');
+        	std::cout << "Invalid input. " << prompt;
+    	}
+    	std::cin.ignore(1000, '\n');
+    	return value;
+}
+
+//product class
 class Product {
 private:
 	int productID;
