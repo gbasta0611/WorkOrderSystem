@@ -118,7 +118,7 @@ public:
 	bool isActive() const;
 };
 
-//4th class for containers
+//4th class for everything else
 class WorkOrderSystem {
 private:
 	std::map<int, Product> products;
@@ -154,7 +154,7 @@ public:
     	void sortWorkOrders();
     	void filterWorkOrders() const;
 
-	//report
+	//reports
     	void generateReports() const;
 
 };

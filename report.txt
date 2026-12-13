@@ -1,0 +1,18 @@
+Manufacturing Report
+Total orders: 14
+By status:
+  Cancelled: 1
+  Completed: 3
+  In Progress: 3
+  On Hold: 2
+  Pending: 5
+Incomplete high-priority orders: 5
+Units produced: 1865
+Units remaining (active): 1334
+Active orders per station:
+  CNC Milling Machine: 1
+  Laser Cutting Station: 2
+  Assembly Bench A: 1
+  Precision Finishing Lathe: 2
+Active order cost: $31076.00
+Average quantity: 249.9
